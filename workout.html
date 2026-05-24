@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Workout - FitBharat AI</title>
+
+  <link rel="stylesheet" href="css/workout.css">
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+  <section class="workout-container">
+
+    <h1>
+      Workout Tracker
+    </h1>
+
+    <div class="workout-grid">
+
+      <div class="workout-card glass">
+
+        <i class="fa-solid fa-dumbbell"></i>
+
+        <h2>
+          Pushups
+        </h2>
+
+        <h3 id="pushupCount">
+          0
+        </h3>
+
+        <button onclick="increasePushup()">
+          Add Pushup
+        </button>
+
+      </div>
+
+      <div class="workout-card glass">
+
+        <i class="fa-solid fa-person-running"></i>
+
+        <h2>
+          Squats
+        </h2>
+
+        <h3 id="squatCount">
+          0
+        </h3>
+
+        <button onclick="increaseSquat()">
+          Add Squat
+        </button>
+
+      </div>
+
+      <div class="workout-card glass">
+
+        <i class="fa-solid fa-stopwatch"></i>
+
+        <h2>
+          Workout Timer
+        </h2>
+
+        <h3 id="timer">
+          00:00
+        </h3>
+
+        <button onclick="startTimer()">
+          Start Timer
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <script src="js/workout.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,32 @@
+body{
+  margin:0;
+  background:#0f172a;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  font-family:Poppins;
+  color:white;
+}
+
+.glass{
+  background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.1);
+  backdrop-filter:blur(14px);
+}
+
+.reminder-card{
+  width:400px;
+  padding:50px;
+  border-radius:25px;
+  text-align:center;
+}
+
+.reminder-card button{
+  margin-top:25px;
+  background:#22d3ee;
+  border:none;
+  padding:16px 28px;
+  border-radius:14px;
+  cursor:pointer;
+}

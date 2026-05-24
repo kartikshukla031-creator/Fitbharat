@@ -1,0 +1,355 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+  overflow-x:hidden;
+  position:relative;
+}
+
+a{
+  text-decoration:none;
+  color:white;
+}
+
+ul{
+  list-style:none;
+}
+
+.glass{
+  background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.1);
+  backdrop-filter:blur(14px);
+}
+
+.blob{
+  position:absolute;
+  border-radius:50%;
+  filter:blur(120px);
+  z-index:-1;
+}
+
+.blob1{
+  width:300px;
+  height:300px;
+  background:#fb923c;
+  top:-100px;
+  left:-100px;
+}
+
+.blob2{
+  width:300px;
+  height:300px;
+  background:#22d3ee;
+  right:-100px;
+  top:200px;
+}
+
+.blob3{
+  width:250px;
+  height:250px;
+  background:#9333ea;
+  bottom:-100px;
+  left:40%;
+}
+
+.navbar{
+  width:90%;
+  margin:auto;
+  margin-top:20px;
+  padding:20px 30px;
+  border-radius:20px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo i{
+  font-size:28px;
+  color:#fb923c;
+}
+
+.logo h1{
+  font-size:30px;
+}
+
+.logo span{
+  color:#22d3ee;
+}
+
+.nav-links{
+  display:flex;
+  gap:35px;
+}
+
+.nav-links a{
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:#22d3ee;
+}
+
+.nav-btn{
+  background:#fb923c;
+  border:none;
+  padding:14px 26px;
+  border-radius:14px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.nav-btn:hover{
+  transform:translateY(-3px);
+}
+
+.hero{
+  min-height:100vh;
+  width:90%;
+  margin:auto;
+
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:50px;
+}
+
+.hero-tag{
+  color:#22d3ee;
+  letter-spacing:3px;
+  margin-bottom:20px;
+}
+
+.hero h1{
+  font-size:75px;
+  line-height:1.1;
+}
+
+.hero h1 span{
+  color:#fb923c;
+}
+
+.hero-desc{
+  margin-top:25px;
+  color:#cbd5e1;
+  line-height:1.8;
+  font-size:18px;
+}
+
+.hero-buttons{
+  margin-top:35px;
+  display:flex;
+  gap:20px;
+}
+
+.primary-btn{
+  background:#fb923c;
+  color:black;
+  border:none;
+  padding:16px 32px;
+  border-radius:14px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+.secondary-btn{
+  background:transparent;
+  border:1px solid #22d3ee;
+  color:#22d3ee;
+  padding:16px 32px;
+  border-radius:14px;
+  cursor:pointer;
+}
+
+.stats-grid{
+  margin-top:50px;
+
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.stats-card{
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+}
+
+.stats-card i{
+  font-size:35px;
+  color:#fb923c;
+}
+
+.stats-card h2{
+  margin-top:15px;
+  font-size:40px;
+}
+
+.stats-card p{
+  color:#cbd5e1;
+  margin-top:8px;
+}
+
+.dashboard-card{
+  padding:35px;
+  border-radius:25px;
+}
+
+.dashboard-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.dashboard-top p{
+  color:#94a3b8;
+}
+
+.dashboard-top h2{
+  margin-top:8px;
+}
+
+.live{
+  background:#22c55e;
+  padding:8px 14px;
+  border-radius:30px;
+  font-size:14px;
+}
+
+.progress-section{
+  margin-top:35px;
+}
+
+.progress-box{
+  margin-bottom:30px;
+}
+
+.progress-title{
+  margin-bottom:10px;
+}
+
+.progress-bar{
+  width:100%;
+  height:14px;
+  background:#1e293b;
+  border-radius:20px;
+  overflow:hidden;
+}
+
+.progress-fill{
+  height:100%;
+  border-radius:20px;
+}
+
+.progress1{
+  width:82%;
+  background:#fb923c;
+}
+
+.progress2{
+  width:70%;
+  background:#22d3ee;
+}
+
+.progress3{
+  width:91%;
+  background:#9333ea;
+}
+
+.features{
+  width:90%;
+  margin:auto;
+  padding:120px 0;
+}
+
+.section-head{
+  text-align:center;
+}
+
+.section-head p{
+  color:#22d3ee;
+  letter-spacing:3px;
+}
+
+.section-head h2{
+  margin-top:20px;
+  font-size:55px;
+}
+
+.feature-grid{
+  margin-top:60px;
+
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:25px;
+}
+
+.feature-card{
+  padding:35px;
+  border-radius:25px;
+  transition:0.4s;
+}
+
+.feature-card:hover{
+  transform:translateY(-10px);
+}
+
+.feature-card i{
+  font-size:40px;
+  color:#fb923c;
+}
+
+.feature-card h3{
+  margin-top:20px;
+  font-size:25px;
+}
+
+.feature-card p{
+  margin-top:15px;
+  color:#cbd5e1;
+  line-height:1.8;
+}
+
+@media(max-width:1000px){
+
+  .hero{
+    grid-template-columns:1fr;
+    padding-top:100px;
+  }
+
+  .hero h1{
+    font-size:55px;
+  }
+
+  .stats-grid{
+    grid-template-columns:1fr;
+  }
+
+  .feature-grid{
+    grid-template-columns:1fr;
+  }
+
+  .navbar{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .nav-links{
+    flex-wrap:wrap;
+    justify-content:center;
+  }
+
+}

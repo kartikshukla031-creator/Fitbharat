@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Dashboard - FitBharat AI</title>
+
+  <link rel="stylesheet" href="css/dashboard.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+  <div class="dashboard-container">
+
+    <aside class="sidebar glass">
+
+      <h2>
+        FitBharat AI
+      </h2>
+
+      <ul>
+
+        <li><a href="index.html">Home</a></li>
+
+        <li><a href="#">Dashboard</a></li>
+
+        <li><a href="workout.html">Workout</a></li>
+
+        <li><a href="reports.html">Reports</a></li>
+
+        <li><a href="bmi.html">BMI</a></li>
+
+      </ul>
+
+    </aside>
+
+    <main class="main-content">
+
+      <div class="top-cards">
+
+        <div class="card glass">
+
+          <i class="fa-solid fa-fire"></i>
+
+          <h2>
+            2450
+          </h2>
+
+          <p>
+            Calories Burned
+          </p>
+
+        </div>
+
+        <div class="card glass">
+
+          <i class="fa-solid fa-droplet"></i>
+
+          <h2>
+            5.2L
+          </h2>
+
+          <p>
+            Water Intake
+          </p>
+
+        </div>
+
+        <div class="card glass">
+
+          <i class="fa-solid fa-heart-pulse"></i>
+
+          <h2>
+            82 BPM
+          </h2>
+
+          <p>
+            Heart Rate
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="chart-section glass">
+
+        <h2>
+          Weekly Performance
+        </h2>
+
+        <canvas id="fitnessChart"></canvas>
+
+      </div>
+
+    </main>
+
+  </div>
+
+  <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>

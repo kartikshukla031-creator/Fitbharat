@@ -1,0 +1,13 @@
+@media(max-width:900px){
+
+  .top-cards,
+  .workout-grid,
+  .reports-grid{
+    grid-template-columns:1fr !important;
+  }
+
+  .sidebar{
+    display:none;
+  }
+
+}

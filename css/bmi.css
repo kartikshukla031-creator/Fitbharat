@@ -1,0 +1,45 @@
+body{
+  margin:0;
+  background:#0f172a;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  font-family:Poppins;
+  color:white;
+}
+
+.glass{
+  background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.1);
+  backdrop-filter:blur(14px);
+}
+
+.bmi-card{
+  width:400px;
+  padding:40px;
+  border-radius:25px;
+  text-align:center;
+}
+
+.bmi-card input{
+  width:100%;
+  margin-top:20px;
+  padding:16px;
+  border:none;
+  border-radius:12px;
+  outline:none;
+}
+
+.bmi-card button{
+  margin-top:25px;
+  background:#fb923c;
+  border:none;
+  padding:16px 28px;
+  border-radius:14px;
+  cursor:pointer;
+}
+
+#result{
+  margin-top:25px;
+}

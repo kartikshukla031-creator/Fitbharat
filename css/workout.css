@@ -1,0 +1,60 @@
+body{
+  margin:0;
+  background:#0f172a;
+  color:white;
+  font-family:Poppins;
+}
+
+.glass{
+  background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.1);
+  backdrop-filter:blur(14px);
+}
+
+.workout-container{
+  width:90%;
+  margin:auto;
+  padding:80px 0;
+}
+
+.workout-container h1{
+  text-align:center;
+  font-size:55px;
+}
+
+.workout-grid{
+  margin-top:60px;
+
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+.workout-card{
+  padding:40px;
+  border-radius:25px;
+  text-align:center;
+}
+
+.workout-card i{
+  font-size:45px;
+  color:#fb923c;
+}
+
+.workout-card h2{
+  margin-top:20px;
+}
+
+.workout-card h3{
+  font-size:50px;
+  margin-top:15px;
+}
+
+.workout-card button{
+  margin-top:25px;
+  background:#22d3ee;
+  border:none;
+  padding:14px 24px;
+  border-radius:14px;
+  cursor:pointer;
+}

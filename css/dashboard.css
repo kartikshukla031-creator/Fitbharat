@@ -1,0 +1,73 @@
+body{
+  margin:0;
+  background:#0f172a;
+  color:white;
+  font-family:Poppins;
+}
+
+.glass{
+  background:rgba(255,255,255,0.08);
+  border:1px solid rgba(255,255,255,0.1);
+  backdrop-filter:blur(14px);
+}
+
+.dashboard-container{
+  display:flex;
+}
+
+.sidebar{
+  width:250px;
+  height:100vh;
+  padding:30px;
+}
+
+.sidebar h2{
+  color:#fb923c;
+}
+
+.sidebar ul{
+  list-style:none;
+  margin-top:40px;
+  padding:0;
+}
+
+.sidebar li{
+  margin-bottom:25px;
+}
+
+.sidebar a{
+  color:white;
+  text-decoration:none;
+}
+
+.main-content{
+  flex:1;
+  padding:40px;
+}
+
+.top-cards{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.card{
+  padding:30px;
+  border-radius:20px;
+}
+
+.card i{
+  font-size:35px;
+  color:#22d3ee;
+}
+
+.card h2{
+  margin-top:15px;
+  font-size:40px;
+}
+
+.chart-section{
+  margin-top:40px;
+  padding:30px;
+  border-radius:20px;
+}
